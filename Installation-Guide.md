@@ -1,4 +1,4 @@
-## ⚠️ If you have a camera, this game uses it, just for the gameplay and nothing else ⚠️
+## ⚠️ If you have a camera, this game uses it, just for the gameplay and nothing else
 
 ### How to open - Windows 10
 Click on download in this [file](https://github.com/CassianoSalgado/lookCloser/blob/main/executables/%5BWIN%5D%20look_closer.exe). When download is finished, double-click in the app.
