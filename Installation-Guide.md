@@ -1,13 +1,11 @@
-## ⚠️ If you have a camera, this game uses it, just for the gameplay and nothing else
-
-### How to open - Windows 10
+## How to open - Windows 10
 Click on download in this [file](https://github.com/CassianoSalgado/lookCloser/blob/main/executables/%5BWIN%5D%20look_closer.exe). When download is finished, double-click in the app.
 
 If you see some warning, just say to open the file anyway.
 
 Wait for game init.
 
-### How to open - macOS
+## How to open - macOS
 Click on download in this [file](https://github.com/CassianoSalgado/lookCloser/blob/main/executables/%5BOSx%5D%20look_closer.zip). Double-click when finished.
 
 MacOS will open an popup like this:
@@ -18,7 +16,7 @@ To solve that, you need to enter your System Preferences, select Privacy and Sec
 
 ![system preferences](https://github.com/CassianoSalgado/lookCloser/blob/main/systemPreferences.png?raw=true)
 
-### How to open - PyCharm
+## How to open - PyCharm
 To open the project in PyCharm, you will need to install some Libraries:
 [How to install libraries in PyCharm](https://www.jetbrains.com/help/pycharm/installing-uninstalling-and-upgrading-packages.html)
 
